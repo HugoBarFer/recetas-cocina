@@ -21,6 +21,7 @@ margin-bottom: 20px;
 border-radius: 8px;
 box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
+<<<<<<< HEAD
 /* Añade al final de css/styles.css: */
 .buscador {
     margin-bottom: 30px;
@@ -43,3 +44,23 @@ padding: 10px 20px;
     cursor: pointer;
 }
 
+=======
+
+/* Añade al final de css/styles.css: */
+.valoracion {
+    margin-top: 10px;
+}
+.estrella {
+    color: #ddd;
+    cursor: pointer;
+    font-size: 20px;
+}
+.estrella:hover,
+.estrella:hover ~ .estrella {
+    color: #ffd700;
+}
+.puntuacion {
+    margin-left: 10px;
+    color: #666;
+}
+>>>>>>> feature/valoracion
